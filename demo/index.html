@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>[IMIĘ_TRENERA] — trener personalny [MIASTO]</title>
+<meta name="description" content="[IMIĘ_TRENERA] — trener personalny w [MIASTO]. [GŁÓWNA_KORZYŚĆ]." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!--
+  ============================================================
+  SZYBKA PERSONALIZACJA (cel: max 30 min)
+  Zamień (Cmd/Ctrl+Shift+H w edytorze -> "znajdź i zamień we wszystkich plikach"):
+
+  [IMIĘ_TRENERA]      - imię i nazwisko
+  [MIASTO]            - miasto / lokalizacja
+  [INICJAŁY]          - inicjały do avatara (np. "JK")
+  [GŁÓWNA_KORZYŚĆ]     - 1 zdanie: co klient zyska (hero H1)
+  [SPECJALIZACJA_1/2/3] - np. "Redukcja masy ciała", "Trening siłowy", "Treningi online"
+  [BIO_TRENERA]        - 2-3 zdania o doświadczeniu / certyfikatach / podejściu
+  [OFERTA_1/2/3_NAZWA] i [OFERTA_1/2/3_OPIS] - usługi
+  [CENA_1/2/3]         - ceny pakietów
+  [TELEFON_TRENERA] / [EMAIL_TRENERA] / [INSTAGRAM_TRENERA]
+  [OPINIA_1/2/3] i [KLIENT_1/2/3] - opinie (jeśli jeszcze brak, zostaw skeleton jak w głównym portfolio)
+
+  Kolor marki: zmień zmienną --accent na początku demo/css/style.css.
+  Zdjęcia: na czas demo zostają placeholdery (inicjały / CSS), realne zdjęcia
+  dopiero w finalnej realizacji po podpisaniu klienta.
+  ============================================================
+-->
+</head>
+<body>
+
+<!-- ===== Nawigacja ===== -->
+<header class="navbar">
+  <div class="container">
+    <a href="#" class="brand"><svg class="icon" data-lucide="dumbbell"></svg> [IMIĘ_TRENERA]</a>
+
+    <nav class="nav-links">
+      <a href="#o-mnie">O mnie</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#efekty">Efekty</a>
+      <a href="#opinie">Opinie</a>
+    </nav>
+
+    <a href="#kontakt" class="btn-primary nav-cta">Zarezerwuj trening <svg class="icon" data-lucide="arrow-right"></svg></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu">
+      <svg class="icon" data-lucide="menu" id="navToggleIcon"></svg>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#o-mnie">O mnie</a>
+    <a href="#oferta">Oferta</a>
+    <a href="#cennik">Cennik</a>
+    <a href="#efekty">Efekty</a>
+    <a href="#opinie">Opinie</a>
+    <a href="#kontakt" class="btn-primary btn-block">Zarezerwuj trening</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="container">
+    <div>
+      <span class="section-label">Trener personalny w [MIASTO]</span>
+      <h1>Trening personalny, który [GŁÓWNA_KORZYŚĆ].</h1>
+      <p class="hero-sub">[IMIĘ_TRENERA] — indywidualny plan treningowy dopasowany do Twojego celu, doświadczenie i podejście, na którym możesz polegać.</p>
+
+      <div class="hero-ctas">
+        <a href="#kontakt" class="btn-primary">Zarezerwuj trening <svg class="icon" data-lucide="arrow-right"></svg></a>
+        <a href="#oferta" class="btn-secondary">Zobacz ofertę</a>
+      </div>
+
+      <div class="hero-badges">
+        <div class="hero-badge"><svg class="icon" data-lucide="check-circle-2"></svg> [SPECJALIZACJA_1]</div>
+        <div class="hero-badge"><svg class="icon" data-lucide="check-circle-2"></svg> [SPECJALIZACJA_2]</div>
+        <div class="hero-badge"><svg class="icon" data-lucide="check-circle-2"></svg> [SPECJALIZACJA_3]</div>
+      </div>
+    </div>
+
+    <div class="hero-photo"><!-- TODO: zdjęcie trenera w finalnej wersji --> [INICJAŁY]</div>
+  </div>
+</section>
+
+<!-- ===== O mnie ===== -->
+<section class="about" id="o-mnie">
+  <div class="container">
+    <div class="about-avatar">[INICJAŁY]</div>
+
+    <div class="about-bio">
+      <span class="section-label">O mnie</span>
+      <h2 class="section-heading">[IMIĘ_TRENERA]</h2>
+      <p>[BIO_TRENERA]</p>
+
+      <div class="about-badges">
+        <div class="about-badge"><svg class="icon" data-lucide="award"></svg> [SPECJALIZACJA_1]</div>
+        <div class="about-badge"><svg class="icon" data-lucide="award"></svg> [SPECJALIZACJA_2]</div>
+        <div class="about-badge"><svg class="icon" data-lucide="award"></svg> [SPECJALIZACJA_3]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Oferta ===== -->
+<section class="offer" id="oferta">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Oferta</span>
+      <h2 class="section-heading">Jak mogę Ci pomóc</h2>
+    </div>
+
+    <div class="offer-grid">
+      <div class="offer-card">
+        <div class="offer-icon"><svg class="icon" data-lucide="dumbbell"></svg></div>
+        <h3>[OFERTA_1_NAZWA]</h3>
+        <p>[OFERTA_1_OPIS]</p>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon"><svg class="icon" data-lucide="laptop"></svg></div>
+        <h3>[OFERTA_2_NAZWA]</h3>
+        <p>[OFERTA_2_OPIS]</p>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon"><svg class="icon" data-lucide="utensils"></svg></div>
+        <h3>[OFERTA_3_NAZWA]</h3>
+        <p>[OFERTA_3_OPIS]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Cennik ===== -->
+<section class="pricing" id="cennik">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Cennik</span>
+      <h2 class="section-heading">Wybierz pakiet dla siebie</h2>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="plan">
+        <p class="plan-name">Trening jednorazowy</p>
+        <p class="plan-price">[CENA_1]</p>
+        <p class="plan-note">Bez zobowiązań</p>
+        <ul class="plan-features">
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> 60 minut treningu</li>
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> Indywidualny plan na trening</li>
+        </ul>
+        <a href="#kontakt" class="btn-secondary btn-block">Zarezerwuj</a>
+      </div>
+
+      <div class="plan featured">
+        <span class="plan-tag">Najpopularniejszy</span>
+        <p class="plan-name">Pakiet 10 treningów</p>
+        <p class="plan-price">[CENA_2]</p>
+        <p class="plan-note">Największa elastyczność</p>
+        <ul class="plan-features">
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> 10 treningów 1 na 1</li>
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> Plan treningowy dopasowany do celu</li>
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> Kontakt między treningami</li>
+        </ul>
+        <a href="#kontakt" class="btn-primary btn-block">Zarezerwuj</a>
+      </div>
+
+      <div class="plan">
+        <p class="plan-name">Plan online (miesiąc)</p>
+        <p class="plan-price">[CENA_3]</p>
+        <p class="plan-note">Trenuj w swoim tempie</p>
+        <ul class="plan-features">
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> Indywidualny plan treningowy</li>
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> Stały kontakt online</li>
+          <li><svg class="icon" data-lucide="check-circle-2"></svg> Korekty co tydzień</li>
+        </ul>
+        <a href="#kontakt" class="btn-secondary btn-block">Zarezerwuj</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Efekty ===== -->
+<section class="results" id="efekty">
+  <div class="container">
+    <span class="section-label on-dark">Efekty</span>
+    <h2 class="section-heading on-dark">Efekty, które mówią same za siebie</h2>
+
+    <div class="results-grid" style="margin-top:2.5rem">
+      <div class="result-card">
+        <div class="result-split"><div>Przed</div><div>Po</div></div>
+        <p>[EFEKT_1_OPIS]</p>
+      </div>
+      <div class="result-card">
+        <div class="result-split"><div>Przed</div><div>Po</div></div>
+        <p>[EFEKT_2_OPIS]</p>
+      </div>
+      <div class="result-card">
+        <div class="result-split"><div>Przed</div><div>Po</div></div>
+        <p>[EFEKT_3_OPIS]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Opinie ===== -->
+<section class="testimonials" id="opinie">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Opinie</span>
+      <h2 class="section-heading">Co mówią klienci</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">
+          <svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg>
+        </div>
+        <p class="quote">„[OPINIA_1]"</p>
+        <p class="author">[KLIENT_1]</p>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">
+          <svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg>
+        </div>
+        <p class="quote">„[OPINIA_2]"</p>
+        <p class="author">[KLIENT_2]</p>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">
+          <svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg><svg class="icon" data-lucide="star"></svg>
+        </div>
+        <p class="quote">„[OPINIA_3]"</p>
+        <p class="author">[KLIENT_3]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Kontakt ===== -->
+<section class="contact" id="kontakt">
+  <div class="container">
+    <div class="contact-info">
+      <span class="section-label on-dark">Kontakt</span>
+      <h2 class="section-heading on-dark">Zarezerwuj trening</h2>
+      <p>Napisz, zadzwoń albo wyślij wiadomość — odpowiadam najszybciej jak mogę.</p>
+
+      <div class="contact-links">
+        <a href="tel:[TELEFON_TRENERA]"><svg class="icon" data-lucide="phone"></svg> [TELEFON_TRENERA]</a>
+        <a href="mailto:[EMAIL_TRENERA]"><svg class="icon" data-lucide="mail"></svg> [EMAIL_TRENERA]</a>
+        <a href="https://instagram.com/[INSTAGRAM_TRENERA]" target="_blank" rel="noopener"><svg class="icon" data-lucide="instagram"></svg> @[INSTAGRAM_TRENERA]</a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="field">
+        <label for="name">Imię</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="field">
+        <label for="contactInfo">Telefon lub e-mail</label>
+        <input type="text" id="contactInfo" name="contactInfo" required>
+      </div>
+      <div class="field">
+        <label for="message">Wiadomość</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit" class="btn-primary btn-block">Wyślij <svg class="icon" data-lucide="send"></svg></button>
+      <p class="form-note">Wiadomość otworzy się w Twoim programie pocztowym.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> [IMIĘ_TRENERA]. Wszystkie prawa zastrzeżone.</p>
+    <div class="footer-links">
+      <a href="tel:[TELEFON_TRENERA]">[TELEFON_TRENERA]</a>
+      <a href="mailto:[EMAIL_TRENERA]">[EMAIL_TRENERA]</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
